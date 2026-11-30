@@ -27,7 +27,3 @@ The form shows actionable field messages and blocks saving until the Zod schema 
 ## Design rationale
 
 See `../Design-Rationale.pdf` for the one-page design rationale. An editable copy is also provided as `../Design-Rationale.docx`.
-
-## Submission items to complete on a device
-
-Use a real phone or simulator to capture the labeled screenshots and record the required one-take walkthrough. Follow `DEVICE-SUBMISSION-CHECKLIST.md` to cover every required screenshot and video step. Native delete confirmation uses `Alert.alert`, so demonstrate that flow on iOS or Android rather than in the web preview. Push this project to your GitHub repository and submit its link with the rationale and video.
